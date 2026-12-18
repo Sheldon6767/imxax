@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini PUBG 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ui">
+    <div>❤️ Կյանք (HP): <span id="hp">100</span></div>
+    <div>🔫 Փամփուշտներ: <span id="ammo">30</span></div>
+    <div>💀 Սպանվածներ: <span id="kills">0</span></div>
+    <div>👥 Ողջ մնացածներ: <span id="alive">16</span></div>
+</div>
+
+<div id="gameOver">
+    <h1 id="endTitle">Խաղն ավարտվեց</h1>
+    <p id="endStats"></p>
+    <button onclick="location.reload()">Խաղալ նորից</button>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
